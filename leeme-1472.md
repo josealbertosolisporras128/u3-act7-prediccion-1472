@@ -1,7 +1,7 @@
 ## jose solis nc 1472
 ## NL = 54 
 _Número de caras detectadas | Píxeles totales de la imagen_
-
+![alt text](image-3.png)
 ## resultados
 ### primeros 5 datos
 ![alt text](image.png)
