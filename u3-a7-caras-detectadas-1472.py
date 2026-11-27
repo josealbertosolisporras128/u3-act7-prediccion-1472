@@ -88,3 +88,5 @@ plt.ylabel('Píxeles totales de la imagen')
 plt.legend()
 plt.tight_layout()
 plt.show()
+
+print("jose solis nc 1472")
